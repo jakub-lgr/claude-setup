@@ -1,0 +1,14 @@
+{
+  "name": "vice-sunset",
+  "version": "1.0.0",
+  "description": "Neon sunset look for the Claude desktop app: a violet to hot pink to orange backdrop, frosted panels, pink accents and gradient message bubbles. Dark mode.",
+  "author": {
+    "name": "jakub-lgr"
+  },
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "look",
+    "mod"
+  ]
+}

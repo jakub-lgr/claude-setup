@@ -72,6 +72,19 @@ From [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/
 
 Tip: in an iOS project enable `emil-design` too if you want `apple-design` and `gestures`.
 
+### `vice-sunset` – a look, on everywhere (mod, no skills)
+
+Not a skill bundle but a mod: a small hooks module that themes the Claude desktop app (Code tab) and the mobile app when a session starts. The terminal and editors draw no themes.
+
+| What | Details |
+|---|---|
+| Backdrop | Still neon sunset gradient: deep violet, magenta, an orange glow in the corner. |
+| Panels | Frosted violet glass, so the sidebars and message box show the gradient through. |
+| Colors | Violet surfaces, lavender text, hot pink accent; dark mode only. |
+| Messages | Your messages in pink to orange gradient bubbles. |
+
+A look is meant for every session, so unlike the bundles it is installed once per machine at user scope (see Install).
+
 ### Video – Tesseract (not in this repo)
 
 [Tesseract by Mirage](https://mirage.app/tesseract) ([mirage-hq/Tesseract](https://github.com/mirage-hq/Tesseract)) is a local video editor, motion graphics and 3D renderer driven by the agent. It is **not part of this marketplace**: it ships under Mirage's own terms, not an open-source license, and needs a downloaded CLI. Install it **per video project**.
@@ -108,6 +121,12 @@ Or from a terminal:
 ```bash
 claude plugin marketplace add jakub-lgr/claude-setup
 claude plugin install core@claude-setup
+```
+
+Optional, the `vice-sunset` look, also once per machine (user scope is the default):
+
+```bash
+claude plugin install vice-sunset@claude-setup
 ```
 
 Do **not** install the other bundles globally. They are installed per project, see below.
@@ -165,7 +184,8 @@ New or changed skills show up in a new session; start one if they do not appear.
 .claude-plugin/marketplace.json   the marketplace: lists every plugin
 plugins/<plugin>/                 one bundle per folder
   .claude-plugin/plugin.json
-  skills/<skill>/SKILL.md
+  skills/<skill>/SKILL.md      (a skill bundle)
+  hooks/hooks.json + register.tsx   (a mod, such as vice-sunset)
 scripts/
   sync-to-project.sh              copies chosen bundles into a project's .claude/skills/
   external-bundles.conf           bundles fetched from other repos by sync-to-project.sh

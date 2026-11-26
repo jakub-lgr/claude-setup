@@ -27,6 +27,12 @@
       "category": "development"
     },
     {
+      "name": "vice-sunset",
+      "source": "./plugins/vice-sunset",
+      "description": "Look for the Claude desktop app: neon sunset backdrop (violet, hot pink, orange), frosted panels, pink accents. A mod, no skills; install at user scope.",
+      "category": "theme"
+    },
+    {
       "name": "ui-ux-pro-max",
       "source": {
         "source": "github",
