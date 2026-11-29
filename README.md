@@ -64,6 +64,16 @@ From [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/
 | `banner-design` | Banners for social media, ads, website heroes and print. |
 | `slides` | HTML presentations with Chart.js. |
 
+### `unslop` – web projects (1 skill)
+
+By Damir Sokolovsky, from [heydamir/unslop](https://github.com/heydamir/unslop) ([CC BY 4.0](https://github.com/heydamir/unslop/blob/main/LICENSE), credit the author). Listed in this marketplace at a pinned commit (`620163e`), installed straight from its own repository, not copied here. Snapshotting a live site needs **Playwright**, the optional story video also needs **ffmpeg**.
+
+| Skill | What it does |
+|---|---|
+| `unslop` | Turns vibecoded, AI-looking UI into a designed interface: audits the signs of slop, proposes a direction from the product and waits for approval, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order. |
+
+It overlaps with `ui-ux-pro-max` (both decide palettes, type and style, with different opinions), so pick one of the two per project. It pairs well with `emil-design`.
+
 ### `ios` – Swift / Xcode projects (1 skill)
 
 | Skill | What it does | Source |
@@ -154,7 +164,7 @@ The script copies the skills of those bundles into `<project>/.claude/skills/` a
 - skills the project has of its own are never touched, the script refuses to overwrite them;
 - `--remove <project> <bundle>` takes a bundle out again, `--list` shows the bundles, `--dry-run` shows what would happen.
 
-Bundles from this repo are copied as they are checked out locally. External bundles (`ui-ux-pro-max`, listed in `scripts/external-bundles.conf`) are fetched from their own repository; their `${CLAUDE_PLUGIN_ROOT}` paths are rewritten to `.claude/skills/` so their scripts are found. Size: `emil-design` is small, `ui-ux-pro-max` adds about 10 MB (search database).
+Bundles from this repo are copied as they are checked out locally. External bundles (`ui-ux-pro-max`, `unslop`, listed in `scripts/external-bundles.conf`) are fetched from their own repository; their `${CLAUDE_PLUGIN_ROOT}` paths are rewritten to `.claude/skills/` so their scripts are found. Size: `emil-design` is small, `unslop` adds about 150 KB, `ui-ux-pro-max` adds about 10 MB (search database). Do not also install a synced bundle as a plugin: a copy in `.claude/skills/` takes precedence and the two get confusing.
 
 ### B) Install the plugin with project scope
 
@@ -170,7 +180,7 @@ This enables the bundle in the project's `.claude/settings.json` only, and needs
 
 | Project | Bundles |
 |---|---|
-| Website / web app | `emil-design`, `ui-ux-pro-max` |
+| Website / web app | `emil-design`, plus `unslop` or `ui-ux-pro-max` |
 | React Native / Expo app | `emil-design` |
 | iOS app in Xcode | `ios` (+ `emil-design` for `apple-design`, `gestures`) |
 | Discord bot, server, API | nothing extra, `core` is enough |

@@ -40,6 +40,16 @@
       },
       "description": "UI/UX design intelligence from nextlevelbuilder: 80 styles, 192 palettes, 74 font pairings, 22 stacks. Installed straight from its own repository, not copied here. Needs Python 3.",
       "category": "design"
+    },
+    {
+      "name": "unslop",
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop",
+        "sha": "620163eedb3529d9cd23a3994ed8d287d06f760d"
+      },
+      "description": "Damir Sokolovsky's unslop: turns vibecoded, AI-looking UI into a designed interface with its own character. Installed straight from its own repository at a pinned commit, not copied here. CC BY 4.0.",
+      "category": "design"
     }
   ]
 }

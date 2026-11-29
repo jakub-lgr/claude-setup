@@ -12,7 +12,7 @@ These skills are copied unchanged into `plugins/<plugin>/skills/`. Each skill's 
 | write-swift | ios | https://github.com/emilkowalski/skills | MIT | Copyright (c) 2026 Emil Kowalski |
 | skill-inspector | core | https://github.com/NVIDIA/skillspector | Apache-2.0 | NVIDIA |
 
-Plugins listed in the marketplace with an external source (`ui-ux-pro-max`) are not copied into this repository; they are installed from their own repositories under their own licenses.
+Plugins listed in the marketplace with an external source (`ui-ux-pro-max`, `unslop`) are not copied into this repository; they are installed from their own repositories under their own licenses. `unslop` is by Damir Sokolovsky (https://github.com/heydamir/unslop) under CC BY 4.0, which requires crediting him and linking to that repository; `sync-to-project.sh` copies its `LICENSE` next to the skill, and its `SKILL.md` carries the credit.
 
 ## ECC
 
